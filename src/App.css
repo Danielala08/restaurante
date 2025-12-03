@@ -1,0 +1,22 @@
+
+@import 'tailwindcss';
+
+/* Oculta barra lateral y otros elementos de navegación al imprimir */
+@media print {
+  .no-print,
+  aside,            /* si tu sidebar es <aside> */
+  .sidebar,         /* si usas clase .sidebar */
+  .app-sidebar,     /* alias comunes */
+  nav               /* oculta barras nav si las tienes */
+  { display: none !important; }
+
+  /* Haz que el contenido principal ocupe todo el ancho */
+  main, .content, #content {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Fondo limpio al imprimir */
+  html, body { background: #fff !important; }
+}
